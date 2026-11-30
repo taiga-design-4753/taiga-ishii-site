@@ -375,6 +375,10 @@ html:not(.still) .hero-text{animation:none!important}
 .more::after{content:"→";color:var(--orange)}
 .tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
 .hl{margin-bottom:36px}
+.hl-card.has-ph{padding:0;display:flex;flex-direction:column}
+.hl-ph{aspect-ratio:1/1;overflow:hidden;background:#111}
+.hl-ph img{width:100%;height:100%;object-fit:cover;display:block}
+.hl-tx{padding:20px 22px 24px}
 .tile{position:relative;display:block;aspect-ratio:4/3;overflow:hidden;color:#fff;text-decoration:none;background:#111}
 .tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.55;transition:transform .6s,opacity .3s}
 .tile:hover img{transform:scale(1.05);opacity:.7}
@@ -390,6 +394,9 @@ header nav a.on{color:var(--orange)}
   .intro{grid-template-columns:1fr;gap:24px}
   .intro .photo img{aspect-ratio:4/3}
   .tiles{grid-template-columns:1fr 1fr;gap:8px}
+  .hl-card.has-ph{display:grid;grid-template-columns:116px minmax(0,1fr)}
+  .hl-ph{aspect-ratio:auto;height:100%;min-height:132px}
+  .hl-tx{padding:14px 14px 16px}
   .tile span{left:12px;bottom:10px;font-size:17px}
   .page-top{padding-top:96px}
 }
@@ -591,9 +598,9 @@ html.menu-open .mlast,html.menu-open .msns{transition:opacity .35s .66s}
 <section id="record">
   <h2 class="reveal">RESULTS<span class="ja" lang="ja">実績</span></h2>
   <div class="hl">
-    <div class="hl-card reveal"><small>2026 FJ1500 第7戦 筑波</small><strong>POLE TO WIN</strong><p>ポールポジションから逃げ切って優勝</p></div>
-    <div class="hl-card reveal"><small>2025 S-FJ日本一決定戦 富士</small><strong>SEMI-FINAL P1</strong><p>予選3位から1周目でトップに浮上し、そのままトップでチェッカーを受けた</p></div>
-    <div class="hl-card reveal"><small>2024 筑波・富士スーパーFJ選手権</small><strong>SERIES P2</strong><p>デビューイヤーでシリーズ2位。第3戦から5戦連続表彰台</p></div>
+    <div class="hl-card has-ph reveal"><div class="hl-ph"><img src="img/hl_fj7.webp" width="320" height="500" alt="2026 FJ1500 第7戦 筑波で優勝トロフィーを持つ石井大雅" loading="lazy" decoding="async" style="object-position:50% 0%"></div><div class="hl-tx"><small>2026 FJ1500 第7戦 筑波</small><strong>POLE TO WIN</strong><p>ポールポジションから逃げ切って優勝</p></div></div>
+    <div class="hl-card has-ph reveal"><div class="hl-ph"><img src="img/rp_2025_no1_sf-800.webp" width="800" height="534" alt="S-FJ日本一決定戦 セミファイナルで集団の先頭を走る石井大雅（#53）" loading="lazy" decoding="async" style="object-position:45% 50%"></div><div class="hl-tx"><small>2025 S-FJ日本一決定戦 富士</small><strong>SEMI-FINAL P1</strong><p>予選3位から1周目でトップに浮上し、そのままトップでチェッカーを受けた</p></div></div>
+    <div class="hl-card has-ph reveal"><div class="hl-ph"><img src="img/rp_2024_tf4-800.webp" width="800" height="533" alt="2024年 筑波・富士 第4戦で2位表彰台に立つ石井大雅" loading="lazy" decoding="async" style="object-position:50% 30%"></div><div class="hl-tx"><small>2024 筑波・富士スーパーFJ選手権</small><strong>SERIES P2</strong><p>デビューイヤーでシリーズ2位。第3戦から5戦連続表彰台</p></div></div>
   </div>
   
   <a class="more" href="results/">全40レースの戦績を見る</a>
