@@ -740,7 +740,7 @@ html.menu-open .mlast,html.menu-open .msns{transition:opacity .35s .66s}
   fetch('../schedule/',{cache:'no-cache'}).then(function(r){if(!r.ok)throw 0;return r.text()}).then(function(h){
     var d=new DOMParser().parseFromString(h,'text/html'),now=new Date();now.setHours(0,0,0,0);
     var y=now.getFullYear(),pm=0,hit=null,cs=d.querySelectorAll('#schedule .card');
-    if(!cs.length)return;
+    if(!cs.length){box.style.display='none';return}
     if(cs.length){var f=(cs[0].querySelector('small').textContent.match(/\d{1,2}/)||[1])[0]; if(+f-(now.getMonth()+1)>6) y--;}
     [].some.call(cs,function(c){
       var sm=c.querySelector('small').textContent,ds=sm.match(/\d{1,2}\.\d{1,2}/g)||[];if(!ds.length)return false;

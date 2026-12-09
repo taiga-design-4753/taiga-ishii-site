@@ -546,12 +546,7 @@ html.menu-open .mlast,html.menu-open .msns{transition:opacity .35s .66s}
   <div class="tick" id="tick" data-base="../" style="margin-bottom:36px" aria-label="次のレース">
     <a href="../schedule/" class="tn"><span class="k">NEXT<b>次のレース</b></span><span class="w"><b>FJ1500 もてぎ・菅生 最終戦</b><span>11.22 SUN　モビリティリゾートもてぎ</span></span><span class="n"></span></a>
   </div>
-  <div class="cards">
-    <div class="card reveal"><small>11.22 SUN</small><h3>FJ1500 もてぎ・菅生 最終戦</h3><p>モビリティリゾートもてぎ</p></div>
-    <div class="card reveal"><small>11.28 SAT</small><h3>FJ1500 筑波・富士 最終戦</h3><p>富士スピードウェイ</p></div>
-    <div class="card reveal"><small>12.05 SAT – 12.06 SUN</small><h3>F110 CUP Winter Cup</h3><p>モビリティリゾートもてぎ</p></div>
-  </div>
-  <p class="note reveal">サーキットでの応援、よろしくお願いします！</p>
+  <p class="note reveal">2026年シーズンの全レースが終了しました。応援ありがとうございました！<br>2027年の日程は、決まり次第お知らせします。</p>
 </section>
 
 
@@ -793,7 +788,7 @@ html.menu-open .mlast,html.menu-open .msns{transition:opacity .35s .66s}
   function get(u){return fetch(base+u,{cache:'no-cache'}).then(function(r){if(!r.ok)throw 0;return r.text()}).then(function(h){return new DOMParser().parseFromString(h,'text/html')})}
   Promise.all([get('schedule/'),get('results/')]).then(function(d){
     var rows=[].slice.call(d[1].querySelectorAll('.rrow[data-y]')),last=null;
-    if(!rows.length||!d[0].querySelector('#schedule .card'))return;
+    if(!rows.length)return;
     rows.forEach(function(r){var x=txt(r,'.rdate').split('.');if(x.length<2)return;
       var dt=new Date(+r.dataset.y,+x[0]-1,+x[1]);if(dt<=now&&(!last||dt>last.dt))last={dt:dt,r:r}});
     var y=now.getFullYear(),pm=0,next=null,c0=d[0].querySelector('#schedule .card small');

@@ -889,7 +889,7 @@ html.menu-open .mlast,html.menu-open .msns{transition:opacity .35s .66s}
   function get(u){return fetch(base+u,{cache:'no-cache'}).then(function(r){if(!r.ok)throw 0;return r.text()}).then(function(h){return new DOMParser().parseFromString(h,'text/html')})}
   Promise.all([get('schedule/'),get('results/')]).then(function(d){
     var rows=[].slice.call(d[1].querySelectorAll('.rrow[data-y]')),last=null;
-    if(!rows.length||!d[0].querySelector('#schedule .card'))return;
+    if(!rows.length)return;
     rows.forEach(function(r){var x=txt(r,'.rdate').split('.');if(x.length<2)return;
       var dt=new Date(+r.dataset.y,+x[0]-1,+x[1]);if(dt<=now&&(!last||dt>last.dt))last={dt:dt,r:r}});
     var y=now.getFullYear(),pm=0,next=null,c0=d[0].querySelector('#schedule .card small');
