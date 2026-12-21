@@ -187,20 +187,31 @@ html.menu-open .mlast,html.menu-open .msns{transition:opacity .35s .66s}
 </style>
 <style id="tap-css">@media (hover:none){header nav a:not(.on):hover{color:inherit}}header nav a,header a.logo{touch-action:manipulation;-webkit-tap-highlight-color:rgba(255,106,0,.3)}header nav{overscroll-behavior-x:contain}header nav a:active{color:var(--orange)}</style>
 <style id="tiger-css">
-.pt svg{width:128px;margin:-53px 0 0 -64px}
-.hlogo .tg path{transform-box:fill-box;transform-origin:center}
-html.op .hlogo .tg-t{animation:tgdrop .45s .35s cubic-bezier(.2,.8,.2,1) both}
-html.op .hlogo .tg-ear{animation:tgup .35s .5s cubic-bezier(.2,.8,.2,1) both}
-html.op .hlogo .tg-cheek.tg-l{animation:tgl .4s .55s cubic-bezier(.2,.8,.2,1) both}
-html.op .hlogo .tg-cheek.tg-r{animation:tgr .4s .55s cubic-bezier(.2,.8,.2,1) both}
-html.op .hlogo .tg-low.tg-l{animation:tgl .4s .63s cubic-bezier(.2,.8,.2,1) both}
-html.op .hlogo .tg-low.tg-r{animation:tgr .4s .63s cubic-bezier(.2,.8,.2,1) both}
-html.op .hlogo .tg-eye{animation:tgeye .3s .82s ease-out both}
-@keyframes tgdrop{from{opacity:0;transform:translateY(-35%)}}
-@keyframes tgup{from{opacity:0;transform:translateY(40%)}}
-@keyframes tgl{from{opacity:0;transform:translateX(-45%)}}
-@keyframes tgr{from{opacity:0;transform:translateX(45%)}}
-@keyframes tgeye{from{opacity:0;transform:scaleX(.1)}}
+.pt svg{width:128px;margin:-53px 0 0 -64px;transform-origin:50% 50%}
+.hlogo .tg path,.hlogo .tgg path{transform-box:fill-box;transform-origin:center}
+.hlogo .tgg{opacity:0}
+/* オープニング（タイガ 2026-12-22「もう少しカッコよく」）：縞が爪のように左右から走り込む → 耳が跳ね上がる → Tが上から叩きつけられて全体が揺れる → 目が光る */
+html.op .hlogo .tg-low.tg-l{animation:tgsl .26s .30s cubic-bezier(.15,.9,.1,1) both}
+html.op .hlogo .tg-low.tg-r{animation:tgsr .26s .30s cubic-bezier(.15,.9,.1,1) both}
+html.op .hlogo .tg-cheek.tg-l{animation:tgsl .26s .38s cubic-bezier(.15,.9,.1,1) both}
+html.op .hlogo .tg-cheek.tg-r{animation:tgsr .26s .38s cubic-bezier(.15,.9,.1,1) both}
+html.op .hlogo .tg-ear.tg-l{animation:tgel .3s .50s cubic-bezier(.2,1.4,.4,1) both}
+html.op .hlogo .tg-ear.tg-r{animation:tger .3s .50s cubic-bezier(.2,1.4,.4,1) both}
+html.op .hlogo .tg-t{animation:tgslam .34s .58s cubic-bezier(.5,0,.2,1) both}
+html.op .hlogo .tg{animation:tgshake .3s .80s linear both}
+html.op .hlogo .tg-eye{animation:tgeye .22s .95s cubic-bezier(.2,.9,.2,1) both}
+html.op .hlogo .tgg{animation:tgglow .9s .95s ease-out both}
+@keyframes tgsl{from{opacity:0;transform:translate(-160%,-40%) skewX(-30deg) scaleX(1.6)}60%{opacity:1}}
+@keyframes tgsr{from{opacity:0;transform:translate(160%,-40%) skewX(30deg) scaleX(1.6)}60%{opacity:1}}
+@keyframes tgel{from{opacity:0;transform:translateY(60%) rotate(-30deg)}}
+@keyframes tger{from{opacity:0;transform:translateY(60%) rotate(30deg)}}
+@keyframes tgslam{0%{opacity:0;transform:translateY(-90%) scale(1.5)}55%{opacity:1;transform:translateY(5%) scale(.96)}75%{transform:translateY(-2%) scale(1.01)}100%{transform:none}}
+@keyframes tgshake{0%,100%{transform:none}20%{transform:translate(1.5px,2px)}40%{transform:translate(-1.5px,-1px)}60%{transform:translate(1px,1px)}80%{transform:translate(-.5px,0)}}
+@keyframes tgeye{from{opacity:0;transform:scaleX(.05)}}
+@keyframes tgglow{0%{opacity:0}25%{opacity:1}100%{opacity:0}}
+/* ページ移動：板が閉じるとトラが少し大きい所から叩きつけられる */
+@media (prefers-reduced-motion:no-preference){html.pt-out .pt svg{animation:tgpt .3s .24s cubic-bezier(.5,0,.2,1) both}}
+@keyframes tgpt{0%{opacity:0;transform:scale(1.6)}60%{opacity:1;transform:scale(.95)}100%{opacity:1;transform:none}}
 </style>
 </head>
 <body>
