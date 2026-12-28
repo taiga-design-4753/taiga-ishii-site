@@ -287,15 +287,15 @@ html.op .hlogo .tgg{animation:tgglow .9s .95s ease-out both}
 <section>
   <h2>Support plans</h2>
   <div class="plans">
-    <div class="plan"><h3>From 1 unit<b>¥5,000+</b></h3>
+    <div class="plan"><h3>From 1 unit<b>¥5,000+</b><i>about US$30</i></h3>
       <ul><li>Your name on the shared “TAIGA SUPPORTERS” sticker on the car (optional)</li><li>Your name on the supporter board on this page (nicknames welcome, optional)</li><li>Email updates for each race: which race is next, and how it went</li></ul></div>
-    <div class="plan"><h3>From 4 units<b>¥20,000+</b></h3>
+    <div class="plan"><h3>From 4 units<b>¥20,000+</b><i>about US$125</i></h3>
       <p class="plus">All the benefits of the 1-unit plan, plus</p>
       <ul><li>Your name in larger lettering on the shared sticker</li></ul></div>
-    <div class="plan"><h3>From 10 units<b>¥50,000+</b></h3>
+    <div class="plan"><h3>From 10 units<b>¥50,000+</b><i>about US$310</i></h3>
       <p class="plus">All the benefits of the 4-unit plan, plus</p>
       <ul><li>An individual sticker with your name on the car</li><li>A pit and paddock tour at the circuit (if passes are available)</li></ul></div>
-    <div class="plan top"><h3>Limited plan<b>¥100,000</b><i>Only 3 places</i></h3>
+    <div class="plan top"><h3>Limited plan<b>¥100,000</b><i>about US$620, only 3 places</i></h3>
       <p class="plus">All the benefits of the 10-unit plan, plus</p>
       <ul><li>An individual name sticker larger than the one in the 10-unit (¥50,000) plan</li><li>Guest passes (if available)</li></ul></div>
   </div>
@@ -303,7 +303,7 @@ html.op .hlogo .tgg{animation:tgglow .9s .95s ease-out both}
     <h3>Size and position of individual name stickers</h3>
     <p>Not yet decided. Once the 2027 car is confirmed, we will settle the size and position with the team and let eligible supporters know.</p>
   </div>
-  <p class="small" style="margin-top:14px">Support runs from sign-up until the end of the 2027 season.</p>
+  <p class="small" style="margin-top:14px">Support runs from sign-up until the end of the 2027 season. Prices are in Japanese yen. US dollar amounts are a guide only (December 2026 rate).</p>
 </section>
 <section>
   <h2>Where your support goes</h2>
@@ -313,8 +313,8 @@ html.op .hlogo .tgg{animation:tgglow .9s .95s ease-out both}
 <section>
   <h2>How it works</h2>
   <ol class="flow">
-    <li>Fill in the form below with the number of units, your name and other details, and send it.</li>
-    <li>We will email you the bank details for your transfer. Please note that bank transfer fees are not included and must be paid by the sender.</li>
+    <li>Write to us through the contact form with the plan you would like, your name and your country.</li>
+    <li>We will reply by email to agree on a payment method. Please do not send money before then. Any transfer fees are paid by the sender.</li>
     <li>Once your payment is confirmed, we will make the sticker and display your name.</li>
   </ol>
 </section>
@@ -323,33 +323,10 @@ html.op .hlogo .tgg{animation:tgglow .9s .95s ease-out both}
   <div class="board">The names of our supporters will appear here.</div>
 </section>
 <section id="form">
-  <h2>Sign-up form</h2>
-<form name="support" method="POST" action="/en/support/thanks/" data-netlify="true" netlify-honeypot="bot-field">
-  <p class="hp"><label>Leave this field empty<input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
-  <div class="f"><label for="units">Units<em>Required</em></label>
-    <select id="units" name="units" required>
-      <option value="">Please select</option>
-    </select>
-    <p class="total">Total<b id="total">—</b></p></div>
-  <div class="f"><label for="name">Name<em>Required</em></label><input type="text" id="name" name="name" autocomplete="name" required placeholder="e.g. Alex Smith"></div>
-  <div class="f"><label for="nick">Name to display<em class="opt">Optional</em></label><input type="text" id="nick" name="display_name" maxlength="15" placeholder="e.g. Alex (up to 15 characters)"><p class="hint">Shown on the sticker and the supporter board. Leave blank if you prefer not to be listed.</p></div>
-  <div class="f"><label for="email">Email<em>Required</em></label><input type="email" id="email" name="email" autocomplete="email" required placeholder="e.g. name@example.com"></div>
-  <div class="f"><label for="msg">Message of support<em class="opt">Optional</em></label><textarea id="msg" name="message" style="min-height:120px"></textarea></div>
-  <label class="agree"><input type="checkbox" name="agree" value="同意する" required><span>I agree to the <a href="../privacy/" target="_blank">Privacy Policy</a></span></label>
-  <button class="send" type="submit">Sign up</button>
-  <p class="note">After you sign up, we will email you the bank details.<br>Please note that we cannot accept cancellations or give refunds once payment has been received.</p>
-</form>
-<script>
-(function(){
-  var s=document.getElementById('units'),t=document.getElementById('total');
-  for(var i=1;i<=30;i++){var o=document.createElement('option');o.value=i+'口（英語ページ）';o.textContent=i+(i===1?' unit':' units')+' (¥'+(i*5000).toLocaleString('en')+')';s.appendChild(o)}
-  var o=document.createElement('option');o.value='限定プラン（英語ページ）';o.textContent='Limited plan (¥100,000, only 3 places)';s.appendChild(o);
-  s.addEventListener('change',function(){
-    var v=s.value,n=v==='限定プラン（英語ページ）'?100000:parseInt(v,10)*5000;
-    t.textContent=v?'¥'+n.toLocaleString('en'):'—';
-  });
-})();
-</script>
+  <h2>Get in touch</h2>
+  <p>Bank transfers to Japan can carry high fees, so please contact us first and we will find a payment method that works for you.</p>
+  <p style="margin-top:20px"><a class="send" href="../contact/?type=sponsor" style="text-decoration:none">Contact us</a></p>
+  <p class="note" style="margin-top:20px;text-align:left">Please note that we cannot accept cancellations or give refunds once payment has been received.</p>
 </section>
 </main>
 <section class="snsonly"><p class="follow">FOLLOW</p><div class="sns">
