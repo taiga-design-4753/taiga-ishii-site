@@ -371,6 +371,8 @@ html.op .hlogo .tgg{animation:tgglow .9s .95s ease-out both}
     if(busy) return; busy=true; // 連打しても移動の予約は1回だけ
     var nv=a.closest('header nav');if(nv){var o=nv.querySelector('a.on');if(o)o.classList.remove('on');a.classList.add('on')} // 押したらすぐ色を変えて反応を見せる
     try{sessionStorage.setItem('ptx',Date.now()+'|'+u.pathname)}catch(x){}
+    var lg=document.querySelector('header a.logo'); // HOMEかロゴを押したときは、トップの開幕演出をもう一度流す
+    if(lg&&a.closest('header')&&!u.hash&&u.pathname===new URL(lg.href).pathname) try{sessionStorage.setItem('tiAgain',Date.now())}catch(x){}
     d.classList.remove('pt-in'); void d.offsetWidth; d.classList.add('pt-out'); // いったん素の状態に戻してから閉じる（入ってすぐ次を押した場合のため）
     setTimeout(function(){location.href=u.href},460);
     setTimeout(function(){busy=false;d.classList.remove('pt-out');back()},6000); // 万一移動できなかったときに板が閉じたままにならないように
