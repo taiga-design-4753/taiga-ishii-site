@@ -219,6 +219,8 @@ html.op .hlogo .tgg{animation:tgglow .9s .95s ease-out both}
 .supbtn{display:none}
 @media(min-width:721px){header nav a[href$="support/"]:not(.on){background:var(--orange);color:#0b0b0b;padding:0 12px;border-radius:4px}header nav a[href$="support/"]:not(.on):hover{color:#0b0b0b;filter:brightness(1.12)}header nav a[href$="support/"]:not(.on) .ja{opacity:1}}
 @media(max-width:720px){header a.supbtn{display:inline-flex;align-items:center;min-height:44px;margin-left:auto;padding:0;position:relative;z-index:11;white-space:nowrap;touch-action:manipulation}header a.supbtn span{background:var(--orange);color:#0b0b0b;font-size:13px;font-weight:900;line-height:1;padding:9px 12px;border-radius:4px}header a.supbtn+a.lang{margin-left:0}}
+/* 幅の狭いスマホ（360〜400px）では、支援ボタン・言語ボタン・メニューが画面からはみ出さないように間隔を詰める */
+@media(max-width:400px){header{gap:6px}header .mbtn{padding-left:4px}header a.supbtn span{padding:9px}}
 @media(max-width:359px){header a.supbtn+a.lang{display:none}}
 </style>
 </head>
@@ -259,7 +261,7 @@ html.op .hlogo .tgg{animation:tgglow .9s .95s ease-out both}
 <p>This is an English translation. If it differs from the <a href="../../privacy/" hreflang="ja">Japanese version</a>, the Japanese version applies.</p>
 <h2>1. Information we collect</h2>
 <ul><li>Information entered in the contact form (name, company or organisation, email address, type of enquiry, message)</li>
-<li>Information entered in the personal sponsorship form (name, name to display, email address, number of units, message of support)</li>
+<li>Information entered in the personal sponsorship form (name, name to display, email address, selected support items, number of units and amount, message of support)</li>
 <li>Information recorded automatically by the hosting service’s servers when you view this site (IP address, browser type, pages viewed, date and time, etc.)</li></ul>
 <h2>2. How we use it</h2>
 <ul><li>To answer and follow up on enquiries</li><li>To consider media, sponsorship and support enquiries</li><li>To send personal sponsors payment details and display their names</li><li>To understand how this site is used and improve it</li></ul>
@@ -276,7 +278,7 @@ html.op .hlogo .tgg{animation:tgglow .9s .95s ease-out both}
 <p>To request disclosure, correction or deletion of your information, please use the <a href="../contact/">contact form</a>. We will respond after confirming your identity.</p>
 <h2>8. Changes</h2>
 <p>We may revise this policy as needed. Changes apply from the time they are posted on this site.</p>
-<p class="date">Established: 12 October 2026<br>Last revised: 13 November 2026</p>
+<p class="date">Established: 12 October 2026<br>Last revised: 31 December 2026</p>
 </div>
 </main>
 <footer><span class="credit"><img src="../../logo/plum-works.svg" width="340" height="38" alt="CREATED BY PLUM WORKS"></span>© Taiga Ishii Racing<a href="../privacy/">Privacy Policy</a></footer>

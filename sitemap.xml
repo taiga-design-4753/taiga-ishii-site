@@ -1,15 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://taigarace.com/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://taigarace.com/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://taigarace.com/profile/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://taigarace.com/results/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://taigarace.com/schedule/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://taigarace.com/gallery/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://taigarace.com/report/</loc><lastmod>2026-12-30</lastmod></url>
-  <url><loc>https://taigarace.com/support/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://taigarace.com/support/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://taigarace.com/contact/</loc><lastmod>2026-12-29</lastmod></url>
-  <url><loc>https://taigarace.com/privacy/</loc><lastmod>2026-12-29</lastmod></url>
-  <url><loc>https://taigarace.com/en/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://taigarace.com/privacy/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://taigarace.com/en/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://taigarace.com/en/profile/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://taigarace.com/en/results/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://taigarace.com/en/schedule/</loc><lastmod>2026-12-29</lastmod></url>
@@ -17,5 +17,5 @@
   <url><loc>https://taigarace.com/en/report/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://taigarace.com/en/support/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://taigarace.com/en/contact/</loc><lastmod>2026-12-29</lastmod></url>
-  <url><loc>https://taigarace.com/en/privacy/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://taigarace.com/en/privacy/</loc><lastmod>2026-12-31</lastmod></url>
 </urlset>

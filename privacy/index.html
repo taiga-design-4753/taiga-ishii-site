@@ -217,6 +217,8 @@ html.op .hlogo .tgg{animation:tgglow .9s .95s ease-out both}
 .supbtn{display:none}
 @media(min-width:721px){header nav a[href$="support/"]:not(.on){background:var(--orange);color:#0b0b0b;padding:0 12px;border-radius:4px}header nav a[href$="support/"]:not(.on):hover{color:#0b0b0b;filter:brightness(1.12)}header nav a[href$="support/"]:not(.on) .ja{opacity:1}}
 @media(max-width:720px){header a.supbtn{display:inline-flex;align-items:center;min-height:44px;margin-left:auto;padding:0;position:relative;z-index:11;white-space:nowrap;touch-action:manipulation}header a.supbtn span{background:var(--orange);color:#0b0b0b;font-size:13px;font-weight:900;line-height:1;padding:9px 12px;border-radius:4px}header a.supbtn+a.lang{margin-left:0}}
+/* 幅の狭いスマホ（360〜400px）では、支援ボタン・言語ボタン・メニューが画面からはみ出さないように間隔を詰める */
+@media(max-width:400px){header{gap:6px}header .mbtn{padding-left:4px}header a.supbtn span{padding:9px}}
 @media(max-width:359px){header a.supbtn+a.lang{display:none}}
 </style>
 </head>
@@ -273,7 +275,7 @@ html.op .hlogo .tgg{animation:tgglow .9s .95s ease-out both}
 <p>ご自身の情報の開示・訂正・削除をご希望の場合は、<a href="../contact/">お問い合わせフォーム</a>からご連絡ください。ご本人であることを確認したうえで対応します。</p>
 <h2>8. 改定</h2>
 <p>本ポリシーは必要に応じて改定し、当サイトに掲載した時点から適用します。</p>
-<p class="date">制定日：2026年10月12日<br>改定日：2026年11月13日</p>
+<p class="date">制定日：2026年10月12日<br>改定日：2026年12月31日</p>
 </div>
 </main>
 <footer><span class="credit"><img src="../logo/plum-works.svg" width="340" height="38" alt="CREATED BY PLUM WORKS"></span>© Taiga Ishii Racing<a href="../privacy/">プライバシーポリシー</a></footer>
